@@ -1,0 +1,16 @@
+# Day18 Track3 — Memory benchmark (offline)
+Compact: threshold_tokens=600, keep_messages=4. Token = ước lượng ceil(len/4), không phải hóa đơn API.
+
+## Standard benchmark — conversations.json (10 conversation, 101 lượt, 14 câu recall)
+
+| Agent | Agent tokens only | Prompt tokens processed | Cross-session recall | Response quality | Memory growth (bytes) | Compactions |
+|---|---:|---:|---:|---:|---:|---:|
+| Baseline | 2606 | 11577 | 0.00 | 1.00 | 0 | 0 |
+| Advanced | 2743 | 22210 | 1.00 | 5.00 | 478 | 0 |
+
+## Long-context stress benchmark — advanced_long_context.json (1 conversation, 16 lượt, 3 câu recall)
+
+| Agent | Agent tokens only | Prompt tokens processed | Cross-session recall | Response quality | Memory growth (bytes) | Compactions |
+|---|---:|---:|---:|---:|---:|---:|
+| Baseline | 2717 | 22128 | 0.00 | 1.00 | 0 | 0 |
+| Advanced | 2757 | 8978 | 1.00 | 5.00 | 331 | 10 |

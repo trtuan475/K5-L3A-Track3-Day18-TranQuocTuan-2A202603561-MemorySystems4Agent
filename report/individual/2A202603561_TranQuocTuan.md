@@ -2,7 +2,7 @@
 
 ## Thông tin và cách tái hiện
 
-- Họ và tên: Tran Quoc Tuan
+- Họ và tên: Trần Quốc Tuấn
 - MSSV: 2A202603561
 - Link repo: https://github.com/trtuan475/K5-L3A-Track3-Day18-TranQuocTuan-2A202603561-MemorySystems4Agent
 - Commit code đã chạy: [điền hash commit sau khi commit]
